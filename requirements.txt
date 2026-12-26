@@ -1,0 +1,3 @@
+# Harici paket gerekmez.
+# Proje yalnızca Python 3.10+ standart kütüphanelerini kullanır
+# (argparse, pathlib, shutil, hashlib, json, datetime).

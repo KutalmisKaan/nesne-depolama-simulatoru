@@ -1,0 +1,2 @@
+Merhaba! Bu dosya nesne depolama simülatörü için örnek test dosyasıdır.
+Ikinci surum: bu satir sonradan eklendi.
