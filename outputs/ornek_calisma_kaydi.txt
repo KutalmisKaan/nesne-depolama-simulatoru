@@ -1,0 +1,49 @@
+﻿# Gerçek çalışma kaydı - 2026-12-26 12:33
+
+> create-bucket odev
+Bucket oluşturuldu: odev
+
+> create-bucket odev
+HATA: 'odev' adlı bucket zaten var.
+
+> upload odev sample_files/not.txt
+Yüklendi: odev/not.txt (v1, 79 bayt)
+
+# (not.txt'ye bir satır eklendi, v2 oluşacak)
+
+> upload odev sample_files/not.txt
+Yüklendi: odev/not.txt (v2, 121 bayt)
+
+> list odev
+[Bucket] odev
+  NESNE         SÜRÜM  BOYUT   HASH      TARİH               DURUM
+  not.txt       v1     79      b3b72c96  2026-12-26T12:33:25 aktif
+  not.txt       v2     121     41149b11  2026-12-26T12:33:26 aktif
+
+> download odev not.txt outputs/indirilen_v1.txt --version 1
+İndirildi: outputs\indirilen_v1.txt (v1) - sha256 doğrulaması: BAŞARILI
+
+> delete odev not.txt
+Çöp kutusuna taşındı: odev/not.txt
+
+> list odev
+[Bucket] odev
+  NESNE         SÜRÜM  BOYUT   HASH      TARİH               DURUM
+
+> list odev --all
+[Bucket] odev
+  NESNE         SÜRÜM  BOYUT   HASH      TARİH               DURUM
+  not.txt       v1     79      b3b72c96  2026-12-26T12:33:25 silindi
+  not.txt       v2     121     41149b11  2026-12-26T12:33:26 silindi
+
+> restore odev not.txt
+Geri yüklendi: odev/not.txt
+
+> list odev
+[Bucket] odev
+  NESNE         SÜRÜM  BOYUT   HASH      TARİH               DURUM
+  not.txt       v1     79      b3b72c96  2026-12-26T12:33:25 aktif
+  not.txt       v2     121     41149b11  2026-12-26T12:33:26 aktif
+
+> download odev yok.txt outputs/x.txt
+HATA: 'yok.txt' nesnesi 'odev' içinde yok.

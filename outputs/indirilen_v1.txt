@@ -1,0 +1,1 @@
+Merhaba! Bu dosya nesne depolama simülatörü için örnek test dosyasıdır.

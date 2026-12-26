@@ -1,0 +1,27 @@
+{
+  "buckets": {
+    "odev": {
+      "created": "2026-12-26T12:33:24",
+      "objects": {
+        "not.txt": [
+          {
+            "name": "not.txt",
+            "version": 1,
+            "size": 79,
+            "hash": "b3b72c96ff5ba0cfd22d07943511196cc1995cdc62e024fae9fa176af2391fb3",
+            "date": "2026-12-26T12:33:25",
+            "deleted": false
+          },
+          {
+            "name": "not.txt",
+            "version": 2,
+            "size": 121,
+            "hash": "41149b11564c1d0a22a2273b757c431f59ac015e7b56a9c57ffbcb2fe14a4921",
+            "date": "2026-12-26T12:33:26",
+            "deleted": false
+          }
+        ]
+      }
+    }
+  }
+}
