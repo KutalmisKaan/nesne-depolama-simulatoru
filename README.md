@@ -1,6 +1,6 @@
 # Nesne Depolama Simülatörü
 
-BTO 221 – Bulut Bilişim ve Yapay Zekâ final projesi (Konu #3).
+BGP 215 – Bulut Bilişim ve Yapay Zekâ final projesi (Konu #3).
 
 ## Problem ve Amaç
 Bulut sağlayıcıların (Amazon S3, Google Cloud Storage) kullandığı **nesne depolama** mantığı dışarıdan bir "kara kutu" gibi görünür. Bu proje, aynı fikri yerel diskte, tek bir Python dosyasıyla simüle eder: bucket oluşturma, sürümlü nesne yükleme, hash ile bütünlük doğrulama, çöp kutusu (soft delete) ve geri yükleme.
